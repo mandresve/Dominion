@@ -7,6 +7,7 @@ Only what somebody has really played. A device that is not here has not been rep
 | Device | Firmware | Screen | Version | Starts | Reads well | Controls | Smooth | Stays up | Sound and saves | Who, when |
 |---|---|---|---|---|---|---|---|---|---|---|
 | TrimUI Brick Pro | NXRedux 2.5.1 | 1024×768 | 0.10.2 | ✅ | ✅ | ✅ | ✅ 58–59 FPS in the city, 43–59 in battle | ✅ | ✅ | developer, 2026-12-24 |
+| TrimUI Brick Pro | NXRedux 2.5.1 | 1024×768 | 0.11.1 | ✅ unpacked from the zip | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | developer, 2026-12-29 |
 
 ## Still missing
 
