@@ -1,0 +1,67 @@
+DOMINION FREEWARE LICENCE, version 1.1
+Copyright (c) 2026 M.A. Velez-Guerrero (@mandresve). All rights reserved.
+
+In short: Dominion is free to play. It is not open source, its assets are not
+free to reuse, and it may not be recompiled, modified or taken to another
+platform without permission. The terms below are the ones that count.
+
+FREE TO PLAY
+
+Permission is granted, free of charge, to any person to download, install,
+use and copy this software, and to redistribute unmodified copies of it,
+provided that:
+
+1. It is not sold, and no charge is made for it beyond the cost of the
+   media it is supplied on. It may not be a paid extra, or be the
+   reason a device, a memory card or a subscription is sold.
+2. This licence and the copyright notice above are included with every copy.
+
+You may record, stream and publish images, sound and video of the game,
+also where that earns you money. Your saved games and postcards are yours.
+
+PORTMASTER
+
+The PortMaster project (https://portmaster.games) and its maintainers are
+additionally permitted to package, host, mirror and distribute Dominion
+through PortMaster, and to change the launch script, packaging, controller
+configuration and other files needed for compatibility with the devices and
+firmware PortMaster supports. This permission extends to any party
+redistributing PortMaster's packages unmodified.
+
+NOT OPEN SOURCE
+
+The source code is not published. The models, images, music, sounds, voices,
+texts, names, game data and other assets made for Dominion are part of the
+game: they are neither free nor libre, and may not be extracted, decrypted,
+reused, or published apart from it.
+
+OTHER PLATFORMS AND OTHER RIGHTS
+
+All other rights are reserved. Recompiling the game, porting it to another
+platform, any other modification, reverse engineering, sale, sublicensing, or
+incorporation of this software, its executable or its assets into another
+product requires prior written permission from the copyright holder, except
+where the law allows it without that permission. Permission can be asked for
+in an issue at https://github.com/mandresve/Dominion/issues
+The permissions above end for whoever breaks these terms. They are not
+withdrawn from copies already lawfully distributed.
+
+THIRD-PARTY COMPONENTS
+
+Dominion includes the following components under their own licences, whose
+texts are in this folder: SQLite (public domain, LICENSE.sqlite.txt), stb
+libraries (MIT or public domain, LICENSE.stb.txt), GLM (MIT,
+LICENSE.glm.txt), JSON for Modern C++ (MIT, LICENSE.json.txt) and the
+Nunito typeface (SIL Open Font License 1.1, LICENSE.nunito.txt). Some
+sounds come from Pixabay under the Pixabay Content License
+(LICENSE.pixabay.txt), and city models come from Kay Lousberg's CC0 packs
+(LICENSE.kaykit.txt). These components keep their own terms, which nothing
+above restricts.
+It links dynamically against the system's SDL2 (zlib licence), OpenGL ES,
+libstdc++, libm and libc, which are not included.
+
+THE SOFTWARE IS PROVIDED AS IS, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE COPYRIGHT
+HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE
+SOFTWARE OR ITS USE.

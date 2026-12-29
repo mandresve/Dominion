@@ -1,0 +1,16 @@
+PIXABAY SOUNDS IN DOMINION
+
+Some of the recordings heard in Dominion (nature, town, animals, creatures
+and battle) come from Pixabay, https://pixabay.com, and are used under the
+Pixabay Content License. Thanks to the people who shared them there.
+
+They were cut, filtered, levelled and mixed with other recordings into the
+sounds of the game.
+
+This is a notice, not the text of the licence. The terms that apply are the
+ones Pixabay publishes:
+
+  https://pixabay.com/service/license-summary/
+  https://pixabay.com/service/terms/
+
+Dominion's own licence (LICENSE.dominion.txt) does not cover them.

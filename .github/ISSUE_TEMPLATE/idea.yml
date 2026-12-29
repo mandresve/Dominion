@@ -1,0 +1,21 @@
+name: An idea
+description: Something you would like to find in the realm, or a permission to ask for
+labels: [idea]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What is it?
+      description: A building, a story, a game for the Square, an expansion, another platform…
+    validations:
+      required: true
+  - type: textarea
+    id: choice
+    attributes:
+      label: What would the player decide, and what would it cost them?
+      description: Leave it empty if it is not that kind of idea.
+  - type: input
+    id: credit
+    attributes:
+      label: If it gets in, how should we name you in the credits?
+      description: Empty, and nobody is named.

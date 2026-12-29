@@ -1,0 +1,40 @@
+name: It runs (or not) on my device
+description: Ten minutes of play, for the test matrix
+labels: [device]
+body:
+  - type: input
+    id: device
+    attributes:
+      label: Device, firmware and version, screen
+      placeholder: RG35XX H, muOS 2508.1, 640x480
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Dominion's version
+      description: On the title, in About.
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Mark what is true
+      options:
+        - label: It starts and shows the title
+        - label: Everything can be read, nothing is cut
+        - label: All the buttons answer, and Select + Start quits
+        - label: It stays up, also after the console sleeps
+        - label: There is sound, and the town is as I left it after quitting
+  - type: dropdown
+    id: speed
+    attributes:
+      label: How does it move?
+      options: [Smooth, Playable, Too slow, It does not start]
+    validations:
+      required: true
+  - type: textarea
+    id: more
+    attributes:
+      label: What went wrong, if anything
+      description: What you did just before, a photo, and ports/dominion/log.txt if you have it.

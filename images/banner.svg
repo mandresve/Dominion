@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-label="Dominion — every kingdom has a story">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#141a3a"/>
+      <stop offset="0.45" stop-color="#3b2a5c"/>
+      <stop offset="0.78" stop-color="#b8574a"/>
+      <stop offset="1" stop-color="#f2a65a"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffe7a8"/>
+      <stop offset="0.55" stop-color="#ffc067" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#ff9a4a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffe3a0"/>
+      <stop offset="0.5" stop-color="#f3c46a"/>
+      <stop offset="1" stop-color="#c98a2c"/>
+    </linearGradient>
+    <linearGradient id="river" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffcf8a" stop-opacity="0.15"/>
+      <stop offset="0.5" stop-color="#ffd79a" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#ffcf8a" stop-opacity="0.15"/>
+    </linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0d0a18" stop-opacity="0"/>
+      <stop offset="1" stop-color="#0d0a18" stop-opacity="0.85"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="1200" height="420" rx="24"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="420" fill="url(#sky)"/>
+    <!-- stars -->
+    <g fill="#fff" opacity="0.75">
+      <circle cx="90" cy="48" r="1.6"/><circle cx="210" cy="92" r="1.1"/><circle cx="330" cy="36" r="1.4"/>
+      <circle cx="470" cy="70" r="1"/><circle cx="760" cy="40" r="1.3"/><circle cx="880" cy="86" r="1"/>
+      <circle cx="1010" cy="52" r="1.6"/><circle cx="1130" cy="100" r="1.1"/><circle cx="600" cy="28" r="1.2"/>
+    </g>
+    <!-- the setting sun -->
+    <circle cx="880" cy="300" r="150" fill="url(#sun)"/>
+    <!-- far hills -->
+    <path d="M0 300 C140 250 260 270 380 285 C520 300 640 240 800 262 C940 280 1060 250 1200 270 L1200 420 L0 420Z" fill="#4a2f4f" opacity="0.85"/>
+    <!-- the citadel -->
+    <g fill="#24182f">
+      <rect x="760" y="210" width="34" height="100"/><path d="M754 212 L777 176 L800 212Z"/>
+      <rect x="800" y="236" width="120" height="74"/>
+      <rect x="836" y="170" width="48" height="140"/><path d="M828 172 L860 120 L892 172Z"/>
+      <rect x="926" y="222" width="30" height="88"/><path d="M920 224 L941 190 L962 224Z"/>
+      <g><rect x="800" y="228" width="10" height="10"/><rect x="820" y="228" width="10" height="10"/><rect x="890" y="228" width="10" height="10"/><rect x="910" y="228" width="10" height="10"/></g>
+      <path d="M859 120 L859 96 L880 103 L859 110Z" fill="#f3c46a"/>
+    </g>
+    <g fill="#ffc067" opacity="0.9">
+      <rect x="854" y="196" width="12" height="16" rx="6"/><rect x="772" y="240" width="8" height="12" rx="4"/><rect x="936" y="250" width="8" height="12" rx="4"/>
+    </g>
+    <!-- near land, houses and trees -->
+    <path d="M0 330 C200 300 420 320 600 318 C800 316 980 300 1200 320 L1200 420 L0 420Z" fill="#1b1224"/>
+    <g fill="#1b1224">
+      <path d="M560 322 L560 296 L578 282 L596 296 L596 322Z"/><path d="M606 322 L606 302 L620 290 L634 302 L634 322Z"/>
+      <path d="M1040 318 L1040 292 L1060 276 L1080 292 L1080 318Z"/>
+      <path d="M480 324 L494 280 L508 324Z"/><path d="M500 324 L516 270 L532 324Z"/><path d="M1100 320 L1114 282 L1128 320Z"/>
+    </g>
+    <g fill="#ffc067"><rect x="574" y="304" width="7" height="8"/><rect x="616" y="308" width="6" height="7"/><rect x="1056" y="300" width="7" height="8"/></g>
+    <!-- the river and its bridge -->
+    <path d="M0 372 C220 352 420 380 640 366 C860 352 1020 378 1200 362" fill="none" stroke="url(#river)" stroke-width="10" stroke-linecap="round"/>
+    <path d="M660 372 Q700 346 740 370" fill="none" stroke="#2a1d33" stroke-width="7"/>
+    <rect width="1200" height="420" fill="url(#fade)"/>
+  </g>
+  <!-- the wordmark -->
+  <g font-family="Georgia, 'Times New Roman', serif" text-anchor="start">
+    <text x="88" y="190" font-size="104" font-weight="700" letter-spacing="10" fill="#1a1020" opacity="0.6">DOMINION</text>
+    <text x="84" y="184" font-size="104" font-weight="700" letter-spacing="10" fill="url(#gold)">DOMINION</text>
+    <rect x="88" y="208" width="420" height="2" fill="#f3c46a" opacity="0.7"/>
+    <text x="88" y="246" font-size="30" font-style="italic" fill="#f6e6c8">Every kingdom has a story.</text>
+    <text x="88" y="284" font-size="19" letter-spacing="3" fill="#e8c9a0" opacity="0.9">A 3D STRATEGY GAME FOR HANDHELDS · OFFLINE · FREE</text>
+  </g>
+</svg>
