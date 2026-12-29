@@ -1,6 +1,6 @@
 ## Notes
 
-Build a town, lead an army and live with your answers. Dominion runs on the clock of your device: farms do best at dawn, markets at dusk, and the works go on while the game is closed. It is a complete game that never asks for a connection, an account or money. It is in beta.
+**Every kingdom has a story, and this one is told by what you decide.** Dominion runs on the clock of your device: farms do best at dawn, markets at dusk, and the works go on while the game is closed. It is a complete game that never asks for a connection, an account or money. It is in beta.
 
 The first start after an install or an update unpacks the game, a minute or two. Your worlds are kept. It needs OpenGL ES 3.0; an analog stick is not needed.
 

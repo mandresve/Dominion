@@ -2,7 +2,7 @@
   <img src="images/banner.svg" alt="Dominion" width="860">
 </p>
 
-<h3 align="center">Turn a stranger away tonight. In a few days they may be back, and they will tell you why.</h3>
+<h3 align="center">A kingdom that lives by your clock, remembers what you did, and fits in your pocket.</h3>
 
 <p align="center">
   <a href="https://github.com/mandresve/Dominion/releases"><img src="https://img.shields.io/github/v/release/mandresve/Dominion?include_prereleases&style=flat-square&label=beta&color=c98a2c" alt="Latest beta"></a>
@@ -21,7 +21,7 @@
 
 ---
 
-**Dominion** is a 3D strategy game made for handhelds. You are given a ruined town on a river, one boat and a clock: yours. Dawn there is dawn here, and the town keeps working while the console sleeps in your pocket.
+**Every kingdom has a story, and this one is told by what you decide.** Dominion is a 3D strategy and city-building game made for handhelds. The Crown broke in five and the realm with it; you arrive at a ruined town on a river and raise it into a capital. Dawn there is dawn here, and the city works while you are away.
 
 <p align="center">
   <img src="images/city-day.jpg" alt="The river town in the late afternoon" width="49%">
@@ -41,7 +41,7 @@
   <img src="images/battle.jpg" alt="A battle in the snow" width="49%">
 </p>
 
-The Crown broke in five. Bring the pieces home, then unite the map, and stay as long as you like: nothing ends because you won.
+Bring home the five shards of the Crown, then unite the map. The reign goes on after that, for as long as you like. **Yours starts on the river.**
 
 ## Install
 
