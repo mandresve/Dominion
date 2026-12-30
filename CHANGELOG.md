@@ -7,6 +7,7 @@ What changes in Dominion for those who play it, the newest version first. The st
 Known, and not fixed yet. No dates promised.
 
 - **RG40XX-H with muOS Funky Jacaranda:** the game loads, then flickers at "Opening the gates" and goes no further. If it happens to you on any device, [your log](docs/TEST-MATRIX.md#ten-minutes-of-testing) helps a lot.
+- **Choosing the language on the first start is silent:** it will sound like every other screen.
 - **The ground is too bare:** it will get textures of grass, earth and stone, and more vegetation.
 - **Low, Medium and High graphics look too much alike:** the difference will be plain to see.
 
