@@ -24,4 +24,4 @@ body:
     id: log
     attributes:
       label: The log
-      description: "In Settings press L1 R1 L1 R1 X Y, turn on the log, launch the game again and repeat it. Then attach ports/dominion/log.txt and, if they exist, conf/last-session.txt and conf/last-crash.txt."
+      description: "In Settings press L1 R1 L1 R1 X Y, see that the log is on (after 0.11.1 a beta has it on by itself), launch the game again and repeat it. Then attach ports/dominion/log.txt and, if they exist, conf/last-session.txt and conf/last-crash.txt."

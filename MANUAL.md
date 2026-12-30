@@ -85,6 +85,7 @@ The Crown broke in five shards, and the realm with it. Each act of your reign br
 
 - Three worlds fit, each with a daily backup. They live in `ports/dominion/conf/`. Copy that folder to keep them safe.
 - When your first landmark is restored you can take **postcards** of your city (City, in the Hub). They are pictures in `conf/postcards/`, yours to share.
+- The game speaks English, Spanish, Italian, French and German. Settings changes the language, and the keyboard for names follows it.
 - Small screen, tired eyes, or motion that makes you dizzy? Settings changes the size of the interface and calms the camera.
 - The game follows the clock of the console. If yours forgets the hour, set it before you play.
 - **"Dominion cannot start: some of its files are damaged":** install it again. Your worlds are safe.

@@ -8,7 +8,7 @@
   <a href="https://github.com/mandresve/Dominion/releases"><img src="https://img.shields.io/github/v/release/mandresve/Dominion?include_prereleases&style=flat-square&label=beta&color=c98a2c" alt="Latest beta"></a>
   <img src="https://img.shields.io/badge/PortMaster-aarch64-3b2a5c?style=flat-square" alt="PortMaster, aarch64">
   <img src="https://img.shields.io/badge/offline-no%20ads%20%C2%B7%20no%20purchases-2ea043?style=flat-square" alt="Offline, no ads, no purchases">
-  <img src="https://img.shields.io/badge/English%20%C2%B7%20Espa%C3%B1ol%20%C2%B7%20Italiano-1f6feb?style=flat-square" alt="English, Español, Italiano">
+  <img src="https://img.shields.io/badge/English%20%C2%B7%20Espa%C3%B1ol%20%C2%B7%20Italiano%20%C2%B7%20Fran%C3%A7ais%20%C2%B7%20Deutsch-1f6feb?style=flat-square" alt="English, Español, Italiano, Français, Deutsch">
   <a href="https://discord.com/channels/1122861252088172575/1587659178284028025"><img src="https://img.shields.io/badge/testing-Discord-5865f2?style=flat-square" alt="Testing thread on Discord"></a>
 </p>
 
@@ -28,6 +28,8 @@
 ---
 
 **Every kingdom has a story, and this one is told by what you decide.** Dominion is a 3D strategy and city-building game made for handhelds. The Crown broke in five and the realm with it; you arrive at a ruined town on a river and raise it into a capital, with heroes, armies, alliances and a throne to fight for. All of it happens inside your device, offline, for you.
+
+You can play it in English, Spanish, Italian, French or German.
 
 <p align="center">
   <img src="images/city-day.jpg" alt="The river town in the late afternoon" width="49%">

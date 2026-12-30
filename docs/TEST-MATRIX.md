@@ -37,4 +37,4 @@ Dominion's version (title → About):
 What went wrong, and what you did just before:
 ```
 
-If it fails: in **Settings** press **L1 R1 L1 R1 X Y**, turn on the log, launch the game again, repeat it, and attach `ports/dominion/log.txt`.
+If it fails: in **Settings** press **L1 R1 L1 R1 X Y**, see that the log is on (after 0.11.1 a beta has it on by itself), launch the game again, repeat it, and attach `ports/dominion/log.txt`.

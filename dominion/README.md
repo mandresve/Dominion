@@ -25,9 +25,9 @@ By M.A. Vélez-Guerrero (mandresve), with music and sounds by M.A. Vélez-Guerre
 
 ## Saves and logs
 
-Saved games and settings are in `ports/dominion/conf/`, and the postcards you take of your city in `conf/postcards/`, a folder for each slot; they are deleted with their world, so copy the ones you want to keep. To spare the SD card the game keeps no log.
-To report a problem, press L1, R1, L1, R1, X, Y in Settings to open Diagnostics, turn on the log and the failure reports,
-launch the game again and repeat what failed; then attach `ports/dominion/log.txt` and, if they exist, `conf/last-session.txt` and `conf/last-crash.txt`.
+Saved games and settings are in `ports/dominion/conf/`, and the postcards you take of your city in `conf/postcards/`, a folder for each slot; they are deleted with their world, so copy the ones you want to keep. A beta keeps a log of its last launch, `log.txt`;
+a stable version keeps none, to spare the SD card. To report a problem, press L1, R1, L1, R1, X, Y in Settings to open Diagnostics, turn on the failure reports (and the log, if it is off),
+launch the game again and repeat what failed; then attach `ports/dominion/log.txt`, `log.prev.txt` (the launch before) and, if they exist, `conf/last-session.txt` and `conf/last-crash.txt`.
 
 ## Compatibility
 

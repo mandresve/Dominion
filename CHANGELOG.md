@@ -6,10 +6,23 @@ What changes in Dominion for those who play it, the newest version first. The st
 
 Known, and not fixed yet. No dates promised.
 
-- **RG40XX-H with muOS Funky Jacaranda:** the game loads, then flickers at "Opening the gates" and goes no further. If it happens to you on any device, [your log](docs/TEST-MATRIX.md#ten-minutes-of-testing) helps a lot.
-- **Choosing the language on the first start is silent:** it will sound like every other screen.
-- **The ground is too bare:** it will get textures of grass, earth and stone, and more vegetation.
-- **Low, Medium and High graphics look too much alike:** the difference will be plain to see.
+- **RG40XX-H with muOS Funky Jacaranda:** in 0.11.1 the game loads, then flickers at "Opening the gates" and goes no further. This version has other ways to open the picture, not tried yet on that device. If it happens to you on any device, [your log](docs/TEST-MATRIX.md#ten-minutes-of-testing) helps a lot.
+- **French and German are new:** no native speaker has read them in the game yet. Tell us which sentence sounds wrong.
+
+## 0.12.41-beta · 2026-12-30
+
+**More light, more languages.**
+
+- **Languages:** French and German join English, Spanish and Italian.
+- **The keyboard for names** has the letters of your language, in the order you know: AZERTY in French, QWERTZ in German.
+- **The land:** textures of grass, earth and stone, more vegetation, and materials that take the light.
+- **Graphics levels:** Low, Medium and High are easy to tell apart: each has its own ground, light and reflections.
+- **Speed:** the detail of each model follows the room it takes on the screen, and Low skips more work. A full city seen from near on High still runs below 60 FPS on a TrimUI Brick Pro.
+- **Fixed:** three cases in which the game could no longer start: a language file missing, a screen that refuses the usual window, and a kingdom left alone for years.
+- **The first start** has its sounds when you choose the language.
+- **For testers:** a beta writes in its log, only as it starts, what it finds out about the device.
+
+[Download](https://github.com/mandresve/Dominion/releases/tag/v0.12.41-beta)
 
 ## 0.11.1-beta · 2026-12-29
 

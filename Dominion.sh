@@ -21,7 +21,10 @@ BINARY="dominion.${DEVICE_ARCH}"
 
 cd "$GAMEDIR"
 LOG="/dev/null"
+LC_ALL=C grep -qsE '[0-9]-([a-z]+-)?(beta|dirty)' "$GAMEDIR/$BINARY" && LOG="$GAMEDIR/log.txt"
 grep -qs '"log": true' "$GAMEDIR/conf/debug.json" && LOG="$GAMEDIR/log.txt"
+grep -qs '"log": false' "$GAMEDIR/conf/debug.json" && LOG="/dev/null"
+[ "$LOG" = "/dev/null" ] || mv -f "$LOG" "$GAMEDIR/log.prev.txt" 2>/dev/null
 exec > "$LOG" 2>&1
 
 ARCHIVE_FILE="$GAMEDIR/gamedata.7z.001"
@@ -49,5 +52,6 @@ $ESUDO chmod +x "$GAMEDIR/$BINARY"
 $GPTOKEYB2 "dominion" &
 pm_platform_helper "$GAMEDIR/$BINARY"
 ./$BINARY --data "$GAMEDIR" --config "$GAMEDIR/conf"
+echo "exit code: $?"
 
 pm_finish
