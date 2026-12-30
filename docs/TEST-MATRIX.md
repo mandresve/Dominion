@@ -26,7 +26,7 @@ Only what somebody has really played. A device that is not here has not been rep
 5. **Does it stay up?** Also after the console sleeps and wakes.
 6. **Sound and saves?** Quit, launch it again: is the town as you left it?
 
-Send it [as an issue](https://github.com/mandresve/Dominion/issues/new?template=device.yml), or in the testing thread of the PortMaster Discord:
+Send it [as an issue](https://github.com/mandresve/Dominion/issues/new?template=device.yml), or in the [testing thread of the PortMaster Discord](https://discord.com/channels/1122861252088172575/1587659178284028025):
 
 ```
 Device / firmware and version / screen:

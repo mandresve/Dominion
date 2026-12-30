@@ -9,6 +9,7 @@
   <img src="https://img.shields.io/badge/PortMaster-aarch64-3b2a5c?style=flat-square" alt="PortMaster, aarch64">
   <img src="https://img.shields.io/badge/offline-no%20ads%20%C2%B7%20no%20purchases-2ea043?style=flat-square" alt="Offline, no ads, no purchases">
   <img src="https://img.shields.io/badge/English%20%C2%B7%20Espa%C3%B1ol%20%C2%B7%20Italiano-1f6feb?style=flat-square" alt="English, Español, Italiano">
+  <a href="https://discord.com/channels/1122861252088172575/1587659178284028025"><img src="https://img.shields.io/badge/testing-Discord-5865f2?style=flat-square" alt="Testing thread on Discord"></a>
 </p>
 
 <p align="center">
@@ -20,6 +21,7 @@
   <a href="MANUAL.md"><b>Player's manual</b></a> ·
   <a href="docs/TEST-MATRIX.md">Tested devices</a> ·
   <a href="CHANGELOG.md">Changelog</a> ·
+  <a href="https://discord.com/channels/1122861252088172575/1587659178284028025"><b>Testing thread</b></a> ·
   <a href="CONTRIBUTING.md">Take part</a>
 </p>
 
@@ -144,7 +146,7 @@ By hand: `Dominion.sh` and the `dominion/` folder of this repository are that sa
 
 ## 🔌 Does it run on mine?
 
-It is a beta, made on a TrimUI Brick Pro and meant for every aarch64 device PortMaster supports. The [test matrix](docs/TEST-MATRIX.md) lists only what somebody has really run. If yours is missing, ten minutes of play and [one report](https://github.com/mandresve/Dominion/issues/new?template=device.yml) put it there.
+It is a beta, made on a TrimUI Brick Pro and meant for every aarch64 device PortMaster supports. The [test matrix](docs/TEST-MATRIX.md) lists only what somebody has really run. If yours is missing, ten minutes of play and [one report](https://github.com/mandresve/Dominion/issues/new?template=device.yml) put it there. Or tell us in the [testing thread on Discord](https://discord.com/channels/1122861252088172575/1587659178284028025): whether you liked it counts as much as whether it runs.
 
 ## 📜 Licence
 

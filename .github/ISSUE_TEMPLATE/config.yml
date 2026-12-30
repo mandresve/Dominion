@@ -1,1 +1,5 @@
 blank_issues_enabled: true
+contact_links:
+  - name: Testing thread on Discord
+    url: https://discord.com/channels/1122861252088172575/1587659178284028025
+    about: Tell us whether you liked it, and how it runs on your device

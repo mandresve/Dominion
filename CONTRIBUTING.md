@@ -11,7 +11,7 @@ You don't need to write code: there is none here. What the kingdom needs is peop
 | **Music, voices, drawings, or a proposal to work together** | Open an issue and tell us what you would like to do before you make it |
 | **A wish to see it on another platform** | Ask in an issue. The licence doesn't allow it without permission, and asking is how one gets it |
 
-**What happens with it.** Everything is read. What fits the game may be built, in our own way and time. By sending an idea, a text or a correction you let us use it in Dominion for free, and we will name you in the credits if you want. Send only what is yours.
+**What happens with it.** Everything is read, here and in the [testing thread on Discord](https://discord.com/channels/1122861252088172575/1587659178284028025). What fits the game may be built, in our own way and time. By sending an idea, a text or a correction you let us use it in Dominion for free, and we will name you in the credits if you want. Send only what is yours.
 
 **Pull requests** are not used here: the folder `dominion/` is the package that players install, made elsewhere.
 
