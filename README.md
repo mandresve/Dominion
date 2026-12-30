@@ -32,7 +32,7 @@
 You can play it in English, Spanish, Italian, French or German.
 
 <p align="center">
-  <img src="images/city-day.jpg" alt="The river town in the late afternoon" width="49%">
+  <img src="images/city-day.jpg" alt="The river town in the morning" width="49%">
   <img src="images/city-night.jpg" alt="The same town under its street lamps" width="49%">
 </p>
 
@@ -113,7 +113,7 @@ the city wears it.
 </tr>
 </table>
 
-<sub>Frames of the game itself at 1024×768, realms thirty and a hundred days old, captured in its desktop test environment.</sub>
+<sub>Frames of the game itself at 1024×768, at Medium quality, a realm thirty days old, captured in its desktop test environment.</sub>
 
 ## 🎮 Controls
 
