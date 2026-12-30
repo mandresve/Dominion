@@ -8,14 +8,16 @@ Only what somebody has really played. A device that is not here has not been rep
 |---|---|---|---|---|---|---|---|---|---|---|
 | TrimUI Brick Pro | NXRedux 2.5.1 | 1024×768 | 0.10.2 | ✅ | ✅ | ✅ | ✅ 58–59 FPS in the city, 43–59 in battle | ✅ | ✅ | developer, 2026-12-24 |
 | TrimUI Brick Pro | NXRedux 2.5.1 | 1024×768 | 0.11.1 | ✅ unpacked from the zip | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | developer, 2026-12-29 |
+| Powkiddy X55 | ROCKNIX, Libmali | 1280×720 | 0.11.1 | ✅ "works like a charm" | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | tester, 2026-12-30 |
+| Anbernic RG40XX-H | muOS Funky Jacaranda | 640×480 | 0.11.1 | ❌ it loads, then flickers at "Opening the gates" | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | tester, 2026-12-30 |
 
 ## Still missing
 
-**Firmware:** ⬜ AmberELEC · ⬜ dArkOS · ⬜ muOS · ⬜ Knulli · ⬜ ROCKNIX Libmali · ⬜ ROCKNIX Panfrost · ⬜ ROCKNIX Adreno (optional)
+**Firmware:** ⬜ AmberELEC · ⬜ dArkOS · ❌ muOS (being looked into) · ⬜ Knulli · ✅ ROCKNIX Libmali · ⬜ ROCKNIX Panfrost · ⬜ ROCKNIX Adreno (optional)
 
-**Screen:** ⬜ 640×480 (the one that matters most) · ⬜ 480×320 (optional) · ⬜ 720×720 (optional) · ✅ 1024×768 · ⬜ 1280×720 or more
+**Screen:** ❌ 640×480 (the one that matters most; one report, being looked into) · ⬜ 480×320 (optional) · ⬜ 720×720 (optional) · ✅ 1024×768 · ✅ 1280×720
 
-**Processor:** ⬜ rk3326 (R36S, RG351) · ⬜ h700 (RG35XX family) · ⬜ rk3566 (RG353, RGB30) · ✅ a133p · ⬜ Snapdragon 865 · ⬜ Snapdragon 662
+**Processor:** ⬜ rk3326 (R36S, RG351) · ❌ h700 (RG35XX and RG40XX families; one report, being looked into) · ✅ rk3566 (X55; RG353 and RGB30 not reported) · ✅ a133p · ⬜ Snapdragon 865 · ⬜ Snapdragon 662
 
 ## Ten minutes of testing
 
