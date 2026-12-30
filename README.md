@@ -19,6 +19,7 @@
   <a href="#-install">Install</a> ·
   <a href="MANUAL.md"><b>Player's manual</b></a> ·
   <a href="docs/TEST-MATRIX.md">Tested devices</a> ·
+  <a href="CHANGELOG.md">Changelog</a> ·
   <a href="CONTRIBUTING.md">Take part</a>
 </p>
 
