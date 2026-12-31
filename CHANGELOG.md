@@ -8,6 +8,18 @@ Known, and not fixed yet. No dates promised.
 
 - **RG40XX-H with muOS Funky Jacaranda:** in 0.11.1 the game loads, then flickers at "Opening the gates" and goes no further. This version has other ways to open the picture, not tried yet on that device. If it happens to you on any device, [your log](docs/TEST-MATRIX.md#ten-minutes-of-testing) helps a lot.
 - **French and German are new:** no native speaker has read them in the game yet. Tell us which sentence sounds wrong.
+- **High on a TrimUI Brick Pro** still runs below 60 FPS in a full city. Medium is the level made for it.
+
+## Coming in the next beta
+
+Built, and not in the download yet.
+
+- **Languages:** Portuguese and Russian. Polish is translated and still being read.
+- **The world outside:** more life on the map and the globe, and water that moves in rivers, seas and channels.
+- **Weather and hour** change little by little: clouds gather, a few drops fall, and then the downpour.
+- **The people:** figures with arms and legs that move, riders on horses that trot, and houses that keep their own hours.
+- **Patronage** is now called Prestige.
+- **Speed:** what the camera does not see is no longer drawn.
 
 ## 0.12.41-beta · 2026-12-30
 
