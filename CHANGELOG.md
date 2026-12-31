@@ -6,20 +6,23 @@ What changes in Dominion for those who play it, the newest version first. The st
 
 Known, and not fixed yet. No dates promised.
 
-- **RG40XX-H with muOS Funky Jacaranda:** in 0.11.1 the game loads, then flickers at "Opening the gates" and goes no further. This version has other ways to open the picture, not tried yet on that device. If it happens to you on any device, [your log](docs/TEST-MATRIX.md#ten-minutes-of-testing) helps a lot.
-- **French and German are new:** no native speaker has read them in the game yet. Tell us which sentence sounds wrong.
+- **RG40XX-H with muOS Funky Jacaranda:** in 0.11.1 the game loads, then flickers at "Opening the gates" and goes no further. Since 0.12.41 it has other ways to open the picture, not tried yet on that device. If it happens to you on any device, [your log](docs/TEST-MATRIX.md#ten-minutes-of-testing) helps a lot.
+- **French, German, Portuguese, Russian and Polish are new:** no native speaker has read them in the game yet. Tell us which sentence sounds wrong.
 - **High on a TrimUI Brick Pro** still runs below 60 FPS in a full city. Medium is the level made for it.
 
-## Coming in the next beta
+## 0.12.99-beta · 2026-12-31
 
-Built, and not in the download yet.
+**Eight languages, and a world that moves.**
 
-- **Languages:** Portuguese and Russian. Polish is translated and still being read.
+- **Languages:** Portuguese, Russian and Polish join the five there were.
 - **The world outside:** more life on the map and the globe, and water that moves in rivers, seas and channels.
 - **Weather and hour** change little by little: clouds gather, a few drops fall, and then the downpour.
 - **The people:** figures with arms and legs that move, riders on horses that trot, and houses that keep their own hours.
+- **Maela's advice, reduced,** now keeps to what matters most.
 - **Patronage** is now called Prestige.
 - **Speed:** what the camera does not see is no longer drawn.
+
+[Download](https://github.com/mandresve/Dominion/releases/tag/v0.12.99-beta)
 
 ## 0.12.41-beta · 2026-12-30
 

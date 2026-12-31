@@ -29,7 +29,7 @@
 
 **Every kingdom has a story, and this one is told by what you decide.** Dominion is a 3D strategy and city-building game made for handhelds. The Crown broke in five and the realm with it; you arrive at a ruined town on a river and raise it into a capital, with heroes, armies, alliances and a throne to fight for. All of it happens inside your device, offline, for you.
 
-You can play it in English, Spanish, Italian, French or German. Portuguese and Russian arrive with the next beta.
+You can play it in English, Spanish, Italian, French, German, Portuguese, Russian or Polish.
 
 <p align="center">
   <img src="images/city-day.jpg" alt="The river town in the morning" width="49%">
