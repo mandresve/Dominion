@@ -9,7 +9,7 @@ Done, and not out yet. We are in the middle of testing: more will join it.
 - **The RG40XX-H's slow seconds:** the game no longer insists, once a minute, on a way of drawing that is slower on that console. We need somebody with one to confirm it when it is out.
 - **One chest a day,** when the day's tasks reach 100 %, with everything the five had between them. The gift of the streets comes once a day too.
 - **Small prizes no longer stop the game:** they come in the small notice. The big screen is for what deserves it.
-- **The music** no longer goes silent in the middle of the day.
+- **Eight new songs** of more than four minutes: two for the city by day and two by night, and others for the heroes, the army and the map. And the music no longer goes silent in the middle of the day.
 
 ## On the list
 
