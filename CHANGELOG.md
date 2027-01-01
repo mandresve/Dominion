@@ -7,6 +7,7 @@ What changes in Dominion for those who play it, the newest version first. The st
 Done, and not out yet. We are in the middle of testing: more will join it.
 
 - **The RG40XX-H's slow seconds:** the game no longer insists, once a minute, on a way of drawing that is slower on that console. We need somebody with one to confirm it when it is out.
+- **The picture behind the menus on the RG40XX-H,** which broke into coloured squares: at Low it is now made another way. To be confirmed there too.
 - **One chest a day,** when the day's tasks reach 100 %, with everything the five had between them. The gift of the streets comes once a day too.
 - **The first start chooses the quality better:** it tries Medium itself, as the game draws it, and the TrimUI Brick Pro now gets Medium on its own. If you never touched that setting, it is measured again, once.
 - **Small prizes no longer stop the game:** they come in the small notice. The big screen is for what deserves it.

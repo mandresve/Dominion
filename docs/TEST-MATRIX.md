@@ -13,7 +13,7 @@ Only what somebody has really played. A device that is not here has not been rep
 | TrimUI Brick Pro | NXRedux 2.5.1 | 1024×768 | 0.12.99 | ✅ | ⬜ | ⬜ | ✅ at Medium, 51–57 FPS in the city's first minute (log) | ⬜ | ⬜ | developer, 2026-12-31 |
 | Powkiddy X55 | ROCKNIX, Libmali | 1280×720 | 0.11.1 | ✅ "works like a charm" | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | tester, 2026-12-30 |
 | Anbernic RG40XX-H | muOS Funky Jacaranda | 640×480 | 0.11.1 | ❌ it loads, then flickers at "Opening the gates" | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | tester, 2026-12-30 |
-| Anbernic RG40XX-H | muOS Funky Jacaranda, Libmali | 640×480 | 0.12.41 | ✅ a world made and played (their log) | ⬜ | ⬜ | ⚠️ 45–50 FPS, with a few slow seconds about once a minute | ⬜ | ⬜ | tester, 2027-01-01 |
+| Anbernic RG40XX-H | muOS Funky Jacaranda, Libmali | 640×480 | 0.12.41 | ✅ a world made and played (their log) | ⚠️ the picture behind the menus breaks up (corrected, for the next version) | ✅ Select + Start quits | ⚠️ 45–50 FPS, with a few slow seconds about once a minute (corrected too) | ⬜ | ⬜ | tester, 2027-01-01 |
 
 ## Still missing
 
