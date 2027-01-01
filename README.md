@@ -8,7 +8,7 @@
   <a href="https://github.com/mandresve/Dominion/releases"><img src="https://img.shields.io/github/v/release/mandresve/Dominion?include_prereleases&style=flat-square&label=beta&color=c98a2c" alt="Latest beta"></a>
   <img src="https://img.shields.io/badge/PortMaster-aarch64-3b2a5c?style=flat-square" alt="PortMaster, aarch64">
   <img src="https://img.shields.io/badge/offline-no%20ads%20%C2%B7%20no%20purchases-2ea043?style=flat-square" alt="Offline, no ads, no purchases">
-  <img src="https://img.shields.io/badge/English%20%C2%B7%20Espa%C3%B1ol%20%C2%B7%20Italiano%20%C2%B7%20Fran%C3%A7ais%20%C2%B7%20Deutsch-1f6feb?style=flat-square" alt="English, Español, Italiano, Français, Deutsch">
+  <img src="https://img.shields.io/badge/languages-en%20%C2%B7%20es%20%C2%B7%20it%20%C2%B7%20fr%20%C2%B7%20de%20%C2%B7%20pt%20%C2%B7%20ru%20%C2%B7%20pl-1f6feb?style=flat-square" alt="English, Español, Italiano, Français, Deutsch, Português, Русский, Polski">
   <a href="https://discord.com/channels/1122861252088172575/1587659178284028025"><img src="https://img.shields.io/badge/testing-Discord-5865f2?style=flat-square" alt="Testing thread on Discord"></a>
 </p>
 
@@ -150,6 +150,8 @@ By hand: `Dominion.sh` and the `dominion/` folder of this repository are that sa
 
 It is a beta, made on a TrimUI Brick Pro and meant for every aarch64 device PortMaster supports. The [test matrix](docs/TEST-MATRIX.md) lists only what somebody has really run. If yours is missing, ten minutes of play and [one report](https://github.com/mandresve/Dominion/issues/new?template=device.yml) put it there. Or tell us in the [testing thread on Discord](https://discord.com/channels/1122861252088172575/1587659178284028025): whether you liked it counts as much as whether it runs.
 
+We are testing now: what you find is corrected as it comes and goes out together in the next version. The [changelog](CHANGELOG.md) says what is already done.
+
 ## 📜 Licence
 
 - **Free to play.** Get it through PortMaster or from here, and share the unmodified package with anyone, never for money.
@@ -160,4 +162,4 @@ The whole text is in [LICENSE](LICENSE).
 
 ## 🙏 Credits
 
-A game by **M.A. Vélez-Guerrero** ([@mandresve](https://github.com/mandresve)). Music and sounds by M.A. Vélez-Guerrero and QNSIA, some sounds from [Pixabay](https://pixabay.com). City models from Kay Lousberg's CC0 Medieval Hexagon Pack. Developed with frontier AI models and custom Quaxam models, on our own engine, Almena. Powered by [Quaxam](https://quaxam.com). Thanks to the PortMaster team and to everyone who tests it.
+A game by **M.A. Vélez-Guerrero** ([@mandresve](https://github.com/mandresve)). Music and sounds by M.A. Vélez-Guerrero and QNSIA, some sounds from [Pixabay](https://pixabay.com). Models from Kay Lousberg's CC0 Medieval Hexagon and Forest Nature packs, and some plants and a paving texture by Quaternius (CC0). Developed with frontier AI models and custom Quaxam models, on our own engine, Almena. Powered by [Quaxam](https://quaxam.com). Thanks to the PortMaster team and to everyone who tests it.

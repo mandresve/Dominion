@@ -2,13 +2,23 @@
 
 What changes in Dominion for those who play it, the newest version first. The story starts with the first public beta.
 
+## In the next version
+
+Done, and not out yet. We are in the middle of testing: more will join it.
+
+- **The RG40XX-H's slow seconds:** the game no longer insists, once a minute, on a way of drawing that is slower on that console. We need somebody with one to confirm it when it is out.
+- **One chest a day,** when the day's tasks reach 100 %, with everything the five had between them. The gift of the streets comes once a day too.
+- **Small prizes no longer stop the game:** they come in the small notice. The big screen is for what deserves it.
+- **The music** no longer goes silent in the middle of the day.
+
 ## On the list
 
 Known, and not fixed yet. No dates promised.
 
-- **RG40XX-H with muOS Funky Jacaranda:** in 0.11.1 the game loads, then flickers at "Opening the gates" and goes no further. Since 0.12.41 it has other ways to open the picture, not tried yet on that device. If it happens to you on any device, [your log](docs/TEST-MATRIX.md#ten-minutes-of-testing) helps a lot.
+- **The first start may choose Low** on a device that can do more, the TrimUI Brick Pro among them. Settings changes it: try Medium.
+- **RG40XX-H with muOS Funky Jacaranda:** it starts and can be played since 0.12.41 (0.11.1 went no further than "Opening the gates"). Medium and High have not been tried there: stay at Low for now. If the picture flickers or stays black on any device, [your log](docs/TEST-MATRIX.md#ten-minutes-of-testing) helps a lot.
 - **French, German, Portuguese, Russian and Polish are new:** no native speaker has read them in the game yet. Tell us which sentence sounds wrong.
-- **High on a TrimUI Brick Pro** still runs below 60 FPS in a full city. Medium is the level made for it.
+- **High on a TrimUI Brick Pro** runs at about 30 FPS in a full city. Medium is the level made for it.
 
 ## 0.12.99-beta · 2026-12-31
 
